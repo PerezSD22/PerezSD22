@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>¿Quieres ser mi Valentín?</title>
+    <!-- Google Fonts -->
+    <link
+      href="[https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap](https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap)"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Contenedor de corazones animados -->
+    <div id="hearts-container"></div>
+
+    <main class="card" id="main-card">
+      <!-- Bloque inicial: La Pregunta -->
+      <div id="question-block">
+        <h1>¿Quieres ser mi Valentín?</h1>
+        <p>Prometo hacerte sonreír todos los días ❤️</p>
+
+        <div class="btn-container">
+          <button class="btn-yes" onclick="acceptLove()">
+            ¡Sí, claro que sí!
+          </button>
+        </div>
+      </div>
+
+      <!-- Bloque final: El Mensaje Largo con Imagen -->
+      <div id="success-message" style="display: none">
+        <h2>¡Sabía que dirías que sí!</h2>
+
+        <!-- Contenedor de imagen en forma de corazón -->
+        <div class="heart-image-container">
+          <img src="DemainxRaven.jpeg" alt="Nuestra Foto" />
+        </div>
+
+        <div class="text-content">
+          <p>
+            Que hayamos escogido esta pareja como nuestro ship del mes no es
+            casualidad. Ambos personajes han pasado por situaciones difíciles,
+            por eso se entendieron bien desde el primer momento.
+          </p>
+          <p>
+            Los dos vieron la oscuridad del otro, y a diferencia de las demás
+            personas, no retrocedieron, avanzaron y se cuidaban mutuamente.
+          </p>
+          <p>
+            Hemos pasado por mucho, hemos vivido por mucho, pero nunca nos hemos
+            dejado solos en ningún momento de nuestra corta vida. Te amo
+            corazon, gracias por todo, gracias por esforzarte por mi, gracias
+            por ayudarme a ser mi mejor versión.
+          </p>
+          <p>Feliz San Valentin,</p>
+          <p>Te amo – Kaze</p>
+        </div>
+        <div class="emoji-celebration">🐻🥰🌹</div>
+
+        <!-- Botón para regresar -->
+        <button class="btn-back" onclick="goBack()">Regresar</button>
+      </div>
+    </main>
+
+    <!-- Confetti Library -->
+    <script src="[https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js](https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js)"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
